@@ -10,3 +10,4 @@ Here is a list of possible improvements:
 * Remove binaries and generated code from repo
 * Make the changelog more visible and readable
 * Add a github page to describe installation and usage with pictures
+* List contributors
