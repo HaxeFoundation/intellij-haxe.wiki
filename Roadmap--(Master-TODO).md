@@ -45,6 +45,7 @@ Here's that list of high level feature areas. These are not in any order of prio
 
 
 ##### Bugs
-    - These are tracked at (https://github.com/TiVo/intellij-haxe/issues) 
+    - These are tracked at https://github.com/TiVo/intellij-haxe/issues
+
 
 
