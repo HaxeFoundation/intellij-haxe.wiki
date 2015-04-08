@@ -45,7 +45,9 @@ Here's that list of high level feature areas. These are not in any order of prio
 
 
 ##### Bugs
+
 * These are tracked at https://github.com/TiVo/intellij-haxe/issues
+
 * [ ] One of the essentials is to achieve robustness in v14 compatibility... at least same level as v13.1.6 ... this will allow enterprise developers to switch over to v14 and going forward we can just focus on developing/targetting v14.
 
 
