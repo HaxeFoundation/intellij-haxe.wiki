@@ -211,6 +211,11 @@ breakpoint lines:
 - **A local variable** whose value the compiler folds into the code that uses it may not exist in the compiled
   program, and then does not appear in **Variables**.
 
+![A breakpoint on a switch over a constant shown as invalid, and a breakpoint inside the matching case where the program stopped](images/cropped/breakpoint-optimized-away.png)
+
+<sub>The `switch` line has no code left, so its breakpoint is invalid (1); the breakpoint inside the matching `case`
+stops (2)</sub>
+
 To keep a function's code as you wrote it while you debug, add `@:analyzer(ignore)` to the function or its class. It
 turns off the compiler's analyzer, which removes the unused `switch` branches, for that code only; remove it again
 when you are done. Switching on a local variable (`var quality = Quality.MEDIUM; switch (quality)`) also keeps the
